@@ -91,7 +91,6 @@
 
 	oplus_chg_core {
 		oplus,chg_framework_v2;
-		oplus,smart_charging_screenoff;
 		oplus,battery_type_by_smem;
 		oplus,chg_spec_version = <OPLUS_CHG_SPEC_VER_V3P7>;
 		oplus,eco_region_list = /bits/ 8 <0x44>;
